@@ -1,0 +1,163 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #f0f8ff;
+        --primary-100: #e0f2ff;
+        --primary-200: #bae6ff;
+        --primary-300: #7dd3fc;
+        --primary-400: #38bdf8;
+        --primary-500: #0ea5e9;
+        --primary-600: #0284c7;
+        --primary-700: #0369a1;
+        --primary-800: #075985;
+        --primary-900: #0c4a6e;
+      }
+    </style>
+</head>
+<body class="bg-gray-900 text-white" style='font-family: "Space Grotesk", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+<div class="flex-grow">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-800 px-10 py-3">
+<div class="flex items-center gap-4">
+<div class="text-primary-500 size-7">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-[-0.015em]">QuizMaster</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="hover:text-primary-400 transition-colors" href="#">Home</a>
+<a class="hover:text-primary-400 transition-colors" href="#">Quizzes</a>
+<a class="hover:text-primary-400 transition-colors" href="#">Challenges</a>
+<a class="hover:text-primary-400 transition-colors" href="#">Leaderboard</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-800 hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-gray-300"> notifications </span>
+<div class="absolute top-2 right-2 flex size-2 rounded-full bg-primary-500"></div>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuARuMd25K94peWDZb3PAEdUPZJ1kg-3M8rfLT0PvyNL3D3ZGfpAEcA6OtzP-j-oS_MqebapQga_tPzSQjO6bT2IwgaOWD4pxCXI62RFJXObWEKpR8NvApNwOd9NCWDG_RYtHObc38aWft84vAs2NwyrWl7kgitr5rHSn_CHU3qPQe0a2tEFoVxxb8sEcSsS2m3cQ20tZDe26KkwYJhQlsa9cu77r8ty2NZ4jlFV9iA4cEx3Eu_vu06ewJI-5hUThr7infIWQTAWhQ4");'></div>
+</div>
+</header>
+<main class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+<div class="flex flex-col gap-10">
+<h1 class="text-4xl font-bold tracking-tight">Your Progress</h1>
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex flex-col gap-4 rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-yellow-400 text-3xl"> military_tech </span>
+<p class="text-lg font-semibold">Points</p>
+</div>
+<p class="text-4xl font-bold">1,250</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-green-400 text-3xl"> trending_up </span>
+<p class="text-lg font-semibold">Level</p>
+</div>
+<p class="text-4xl font-bold">7</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-red-400 text-3xl"> local_fire_department </span>
+<p class="text-lg font-semibold">Streak</p>
+</div>
+<p class="text-4xl font-bold">5 days</p>
+</div>
+</section>
+<section class="rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<h2 class="text-xl font-bold">Level Progress</h2>
+<p class="text-sm font-medium text-gray-400">60% to Level 8</p>
+</div>
+<div class="relative h-4 w-full rounded-full bg-gray-700">
+<div class="absolute h-4 rounded-full bg-primary-600" style="width: 60%;"></div>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-4">Achievements</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfLy2yEqXyXZimkUVwbOzm83hj8YydrU3K-AlfEMMcpQ54emnET3sQXQ3PD7EOgN9-nU8JHVhQ82avCuewuq2jDjWwXFZtvoY3g8NCW_ZaqH4AoZ2A7jlveXok1cp2eujRyuEa-ky1jHBFVpeoVeF71zslmgccAcpp40h5XMR_GRZT-mRkgeZz9gIxWLCa3ABrb2H_gMhTJfxS-Jv3izalsm1RJ6FscWgbCYz7Taw68oQSeaZ_rjcnze4OC7s-OYuPb27qhhyaOpQ");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Quiz Novice</p>
+</div>
+</div>
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDibSatCjxK3h-McOA9NCRV48_BaQQEVnYqItt61xrEnzXikkxWSqYKD9k14KW87tyXm3zsPfrvrPjWqD2SnMUZD77JuE0zdu4rnNwb-3P43KZZg2HEvgkGT2eGwQsmEye4F_arQG8xfPtzI8DerdDKKO87fEFAu6s5LSCOvRG2COgywkGLmgLiIDJa5NVaMvBYfRrNpVtdt_YJxc6L2gZKwR1txE380KM11zyiQfhK0cAvFOR0hfijCbDfJ8snek5j3wHRcK7fv0");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Streak Starter</p>
+</div>
+</div>
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDIubK6jGYtrsjwXzwUOVaAi40FmWyR7wzoTpODCAanNnPlbU3yn4P1GBh0KFzFVTXVaG4q1-k638pID-CHU-xIEUqIcnFD3YXTWpn00o34ybwGyXMfk5LevJh07f5hosTUZmiK7MD2wE6cKANVwNQDfx1zh_wyVznGdCrq1FoEKYlX4Xh0YHuOf9THJXAuDGMiK7ac9NbaY18sEh47DpATAClZAbMTFhGcvQ6Y6bpjvL0h4-xiXiAmsRmjMDnXVYW7DmYtA31VcVM");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Perfect Score</p>
+</div>
+</div>
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuGoo1NrntklTnxBA2mbN0D9OhKgZeyHnS5pLQfPSujadS1PtwTlWQCFRoXHhP_6vQgnAFrjbF66w3KGrDSwAHCrb9eDgwD2f-7QAoilyDLV_RvQ1ck4RE6wYV_hKs4iPotEYohCTPkWmBn0jwhosQQreSxqOcprHGmzUuvW1GOKhnzMfMfiqIo5WCUnU8Fo9NO16mrCluM3_I6YUwMfp9TIF-JYMcPRWzu5Eeo76ujRuZobJ_ypYQ94GcXByuZecElAGZ72sxgfw");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Speed Demon</p>
+</div>
+</div>
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALWLGeSyLvwAWEBO0wfAXUa_I64ZYFQo9mrc5DNkQFS-opU3w0sEf5yVZny0OGpZXk-mhnLmjX6nwASDtgLKvPxYFPSbBFa1lfmi-RisAaO5DoRJuqK2Q54uFQkfTjneGFCetzubJKvUvwPwJSmJoLf7nMYjZFWAFFxYKE6QvHTbHP2ZqJ8RcIBrdwLLLb2-Hed2drVWHGvdgYDWb6XzzNF96qqRnb6x9Qxmcf_aWDrIeN1Wg3zGRVvBFNo8X81sVqdvj03dcCjDU");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Knowledge Seeker</p>
+</div>
+</div>
+<div class="group relative aspect-square">
+<div class="w-full h-full rounded-lg bg-center bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBXkDwrKZtJAWPeTctzZl_7zEBOP8hYAznhUUIuj4YpkwTh7KuLCwGtIDDzX4t2Ypy-VW3lUswCRiAswMddE28gmlylCjuAX36147-3VsQd7o8J4_b-dRmFvN7qSkhDiJ1aWDptHHxKE1fsK4cfkozOmqmp2Jm9CQ-T3wUe4qC8RCNOJTeZm0Byax55kKBE4UTk6TQsBrGOqEiYvLlsK9IKLggX0N9WbOXWRhFn9zBhiq4SQUvexdFL-JJApBE1lMo0IOFodaVkLkc");'></div>
+<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-center text-sm font-bold p-2">Trivia Master</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-4">Streak Progress</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<h3 class="text-lg font-semibold">Daily Streak</h3>
+<p class="text-sm font-medium text-gray-400">5 / 7 days</p>
+</div>
+<div class="flex items-center gap-1">
+<div class="h-2 w-full rounded-full bg-red-400"></div>
+<div class="h-2 w-full rounded-full bg-red-400"></div>
+<div class="h-2 w-full rounded-full bg-red-400"></div>
+<div class="h-2 w-full rounded-full bg-red-400"></div>
+<div class="h-2 w-full rounded-full bg-red-400"></div>
+<div class="h-2 w-full rounded-full bg-gray-700"></div>
+<div class="h-2 w-full rounded-full bg-gray-700"></div>
+</div>
+</div>
+<div class="rounded-xl bg-gray-800 p-6 shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<h3 class="text-lg font-semibold">Weekly Streak</h3>
+<p class="text-sm font-medium text-gray-400">2 / 4 weeks</p>
+</div>
+<div class="flex items-center gap-1">
+<div class="h-2 w-full rounded-full bg-blue-500"></div>
+<div class="h-2 w-full rounded-full bg-blue-500"></div>
+<div class="h-2 w-full rounded-full bg-gray-700"></div>
+<div class="h-2 w-full rounded-full bg-gray-700"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

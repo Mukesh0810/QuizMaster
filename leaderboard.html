@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #ea2a33;
+      }
+    </style>
+</head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-10 py-3 shadow-sm">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-gray-800">
+<span class="material-symbols-outlined text-[var(--primary-color)] text-3xl"> workspace_premium </span>
+<h2 class="text-gray-800 text-xl font-bold leading-tight tracking-tight">QuizMaster</h2>
+</div>
+<nav class="flex items-center gap-6">
+<a class="text-gray-600 hover:text-[var(--primary-color)] text-base font-medium leading-normal" href="#">Home</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] text-base font-medium leading-normal" href="#">Quizzes</a>
+<a class="text-[var(--primary-color)] text-base font-bold leading-normal" href="#">Leaderboard</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] text-base font-medium leading-normal" href="#">Profile</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="relative flex items-center min-w-40 max-w-64">
+<span class="material-symbols-outlined absolute left-3 text-gray-500"> search </span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:ring-opacity-50 border-gray-300 bg-gray-100 h-10 placeholder:text-gray-500 px-10 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</label>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-white shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbo8ZPvL2EPusTnZiqGqjtyftpImsBmdDDlC51Vps5LJORR3TRPTD3sHeyaSAStbUt2INEA-wdY-oPxbEyj_v5cJw4dIsxDHsjMSZHtj1T_-EHibN41P3qjomNeUHzu2BFZMVBMGdm331BGpWlDmiLNJNcZ_D3-1_5umM9u-w6zYoApAWIcZFwKjwvC2FTTMCdsIr57uCDZMM6INDPzNePs5RsDigkRdxsad5FYzl2IcZ45U79Md9Ls8M6b_huI4Is7x-DMcNKLMY");'></div>
+</div>
+</header>
+<main class="flex-1 px-40 py-10">
+<div class="layout-content-container flex flex-col max-w-5xl mx-auto flex-1">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<div class="flex flex-col gap-2">
+<h1 class="text-gray-900 text-4xl font-bold leading-tight tracking-tighter">Leaderboard</h1>
+<p class="text-gray-500 text-lg font-normal leading-normal">Top performers across all categories</p>
+</div>
+</div>
+<div class="border-b border-gray-200">
+<nav class="flex px-4 gap-6 -mb-px">
+<a class="flex items-center justify-center border-b-2 border-b-[var(--primary-color)] text-[var(--primary-color)] pb-3 pt-4" href="#">
+<p class="text-base font-semibold leading-normal">All Categories</p>
+</a>
+<a class="flex items-center justify-center border-b-2 border-b-transparent text-gray-500 hover:text-gray-800 hover:border-gray-300 pb-3 pt-4" href="#">
+<p class="text-base font-medium leading-normal">Science</p>
+</a>
+<a class="flex items-center justify-center border-b-2 border-b-transparent text-gray-500 hover:text-gray-800 hover:border-gray-300 pb-3 pt-4" href="#">
+<p class="text-base font-medium leading-normal">History</p>
+</a>
+<a class="flex items-center justify-center border-b-2 border-b-transparent text-gray-500 hover:text-gray-800 hover:border-gray-300 pb-3 pt-4" href="#">
+<p class="text-base font-medium leading-normal">Literature</p>
+</a>
+</nav>
+</div>
+<div class="p-4 @container">
+<div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+<table class="w-full">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-4 text-left text-xs font-semibold uppercase tracking-wider text-gray-500">Rank</th>
+<th class="px-6 py-4 text-left text-xs font-semibold uppercase tracking-wider text-gray-500">Username</th>
+<th class="px-6 py-4 text-right text-xs font-semibold uppercase tracking-wider text-gray-500">Score</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-gray-700 w-16">1</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Alex Turner</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-semibold text-[var(--primary-color)]">985</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-gray-700 w-16">2</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Samantha Reed</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-semibold text-[var(--primary-color)]">970</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-lg font-bold text-gray-700 w-16">3</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Ethan Blake</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-semibold text-[var(--primary-color)]">960</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">4</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Olivia Carter</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">955</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">5</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Noah Bennett</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">940</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">6</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Isabella Hayes</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">930</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">7</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Liam Foster</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">925</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">8</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Sophia Morgan</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">910</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">9</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Jackson Reed</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">905</td>
+</tr>
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-600 w-16">10</td>
+<td class="px-6 py-4 whitespace-nowrap text-base font-medium text-gray-800">Ava Harper</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-base font-medium text-gray-600">890</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

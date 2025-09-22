@@ -1,0 +1,156 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #137fec;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-slate-100">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 px-10 py-3 bg-white">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-slate-900">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path></svg>
+</div>
+<h2 class="text-slate-900 text-xl font-bold leading-tight tracking-[-0.015em]">QuizMaster</h2>
+</div>
+<nav class="flex items-center gap-6">
+<a class="text-slate-600 hover:text-[var(--primary-color)] text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-slate-600 hover:text-[var(--primary-color)] text-sm font-medium leading-normal" href="#">Quizzes</a>
+<a class="text-[var(--primary-color)] text-sm font-bold leading-normal" href="#">Challenges</a>
+<a class="text-slate-600 hover:text-[var(--primary-color)] text-sm font-medium leading-normal" href="#">Leaderboard</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="relative flex-col min-w-40 !h-10 max-w-64 hidden md:flex">
+<div class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500">
+<span class="material-symbols-outlined">
+                  search
+                  </span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-slate-900 focus:outline-0 focus:ring-2 focus:ring-[var(--primary-color)] border border-slate-200 bg-white h-full placeholder:text-slate-500 pl-10 pr-4 text-sm font-normal leading-normal" placeholder="Search" value=""/>
+</label>
+<button class="flex size-10 cursor-pointer items-center justify-center overflow-hidden rounded-full hover:bg-slate-100 text-slate-600">
+<span class="material-symbols-outlined">
+                notifications
+                </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDv_L32_pBUvDcSK3my6HtUZuaoWpFdOEJjasZ8_2ABK_XWVyDY-aCY8Z_2cu6kOhDDB4K9QDS0gGCa6FAmu5eaS3mz07tIFkLklAxcQ7yp9hYIcr5piQxEEKn2m4w864zVjQl4u_YvjSkPCcI4V4-vww4_FYfj8VzoPBMryNZRuWaR-EtVzJjbzN2qn1Mq0nIb28hvwKkPYeeOv_hbtcJiCyScJmFBG_fmyeBWtUgbklrTOM9vrvqS8FhA1Y2_EOuPGz0rOzl55Sc");'></div>
+</div>
+</header>
+<main class="flex-1 px-10 md:px-20 lg:px-40 py-8">
+<div class="layout-content-container flex flex-col max-w-4xl mx-auto">
+<div class="flex flex-col gap-2 mb-8">
+<h1 class="text-slate-900 text-4xl font-bold leading-tight">Daily &amp; Weekly Challenges</h1>
+<p class="text-slate-600 text-base font-normal leading-normal">Test your knowledge with our curated challenges. Compete with others and climb the leaderboard!</p>
+</div>
+<section>
+<h2 class="text-slate-900 text-2xl font-bold leading-tight tracking-tight mb-6">Current Challenges</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-4 rounded-lg bg-white p-6 shadow-sm border border-slate-200">
+<div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5oEggkET-Bip5ZyX_w9XL7gxLVlgm-HdBYzMf8SvuHc2Qh-IfLsxPZnicy8RboKq2qv782eNEOauakQ7Fq6ygNUJ8sZiLrZnLRpH2Xy4IhNxbYP4VMfgBPsRUOlYxwrQxuSlA3Pcu70zvOB9CGRRzidjNb8ydOa4gtOAlAMKLDoGItdBnx52xloKPMTKnp4hGSyoxCdUNtoXkUySbpLzj6tcnteLHFpnAqxoNipnQAeqORVwyAbEdg_ybqRzm6oBgqd3T9N5AlXE");'></div>
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 text-lg font-bold leading-tight">Daily Trivia Challenge</h3>
+<div class="flex items-center gap-4 text-slate-500 text-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">category</span>
+<span>General Knowledge</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">timer</span>
+<span>23h 59m remaining</span>
+</div>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-md h-10 px-4 bg-[var(--primary-color)] text-white text-sm font-bold leading-normal tracking-wide hover:bg-blue-600 transition-colors">
+<span>Start Challenge</span>
+</button>
+</div>
+<div class="flex flex-col gap-4 rounded-lg bg-white p-6 shadow-sm border border-slate-200">
+<div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjsZrh6suAB72CEoJeCXQeva0RC_ejQu2UNUn87YkM8iXpVoqxsoXz6i5mnjw_o2ntNd7vsbJkUerA0jm23FC6Cjx-x4w-UVHKrjj0ugBgYa0bFGf4NEkcNUG-o_bY3DZUm09JjiEqyijpbXT03oQljpBbqTep6uHbKKHZyr8Ek2aJetn1Lfo_XJTT5Fp5ryEXDp00zn9NUB8Ku4O5sLssd9pic72PwCrB39vHRwGa5jc10Jxu7Z8V7ylQt7o9t0Uwlew_8HKDaqM");'></div>
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 text-lg font-bold leading-tight">Weekly Tech Quiz</h3>
+<div class="flex items-center gap-4 text-slate-500 text-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">category</span>
+<span>Technology</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">timer</span>
+<span>6d 23h remaining</span>
+</div>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-md h-10 px-4 bg-[var(--primary-color)] text-white text-sm font-bold leading-normal tracking-wide hover:bg-blue-600 transition-colors">
+<span>Start Challenge</span>
+</button>
+</div>
+</div>
+</section>
+<section class="mt-12">
+<h2 class="text-slate-900 text-2xl font-bold leading-tight tracking-tight mb-6">Past Challenges</h2>
+<div class="overflow-x-auto rounded-lg border border-slate-200 bg-white shadow-sm">
+<table class="w-full text-left">
+<thead class="bg-slate-50">
+<tr>
+<th class="px-6 py-3 text-sm font-medium text-slate-600">Challenge</th>
+<th class="px-6 py-3 text-sm font-medium text-slate-600">Category</th>
+<th class="px-6 py-3 text-sm font-medium text-slate-600">Date</th>
+<th class="px-6 py-3 text-sm font-medium text-slate-600">Score</th>
+<th class="px-6 py-3 text-sm font-medium text-slate-600">Rank</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">History Buff Challenge</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">History</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">2024-01-15</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">
+<span class="font-semibold text-green-600">85</span>/100
+                      </td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600 font-semibold">#12</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Science Whiz Quiz</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">Science</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">2024-01-08</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">
+<span class="font-semibold text-orange-600">70</span>/100
+                      </td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600 font-semibold">#35</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900">Literature Legends</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">Literature</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">2023-12-31</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600">
+<span class="font-semibold text-green-600">92</span>/100
+                      </td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-600 font-semibold">#5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

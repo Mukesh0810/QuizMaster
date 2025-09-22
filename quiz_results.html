@@ -1,0 +1,81 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+</head>
+<body class="bg-gray-50 text-gray-900" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 px-10 py-4">
+<div class="flex items-center gap-4 text-gray-900">
+<div class="size-6 text-[#ea2a33]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path></svg>
+</div>
+<h2 class="text-gray-900 text-xl font-bold leading-tight tracking-[-0.015em]">QuizMaster</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-gray-600 hover:text-[#ea2a33] text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-gray-600 hover:text-[#ea2a33] text-sm font-medium leading-normal" href="#">Quizzes</a>
+<a class="text-gray-600 hover:text-[#ea2a33] text-sm font-medium leading-normal" href="#">Leaderboard</a>
+<a class="text-gray-600 hover:text-[#ea2a33] text-sm font-medium leading-normal" href="#">Profile</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA60UmTi1mid5b7o7vWO8oEWJWLXadtu9YGpZ46VEpby6dBQ-NTt3rtWjTwdgQawGvO0mw2QGHmzjgSmRu3Mz-4P9iPoWSqGc6ObsgzqkhLHY4z5UUbYhhgaY9Mbumb_vuZi1w45KHMatxNL_hhWGTuGR4l1cIn0qc9dhO2CCo78Q8TH1fKMx2oq7V_xS90xZHyxyVnquetBTWcR5-wnxXSRrNYmNBJ2L2fai2ICzAvSQFUcujOdxR5i4LxU6bXqTF8-A3qF1rFm6w");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4">
+<div class="w-full max-w-2xl">
+<div class="bg-white rounded-2xl shadow-lg p-8 text-center">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 mb-2">Quiz Complete!</h1>
+<p class="text-lg text-gray-500 mb-8">Here's a summary of your performance.</p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+<div class="bg-gray-100/50 rounded-xl p-6">
+<p class="text-4xl font-bold text-[#ea2a33]">85</p>
+<p class="text-sm font-medium text-gray-500 mt-2">Total Score</p>
+</div>
+<div class="bg-gray-100/50 rounded-xl p-6">
+<p class="text-4xl font-bold text-green-500">10</p>
+<p class="text-sm font-medium text-gray-500 mt-2">Correct Answers</p>
+</div>
+<div class="bg-gray-100/50 rounded-xl p-6">
+<p class="text-4xl font-bold text-red-500">5</p>
+<p class="text-sm font-medium text-gray-500 mt-2">Incorrect Answers</p>
+</div>
+</div>
+<div class="mb-8">
+<div class="flex justify-between items-center mb-2">
+<p class="text-base font-medium text-gray-700">Overall Performance</p>
+<p class="text-base font-bold text-[#ea2a33]">85%</p>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2.5">
+<div class="bg-[#ea2a33] h-2.5 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<p class="text-gray-600 max-w-md mx-auto mb-8">
+                You've successfully completed the quiz! Your score reflects your knowledge and speed. Keep up the great work!
+              </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="flex min-w-[150px] items-center justify-center gap-2 rounded-full h-12 px-6 bg-[#ea2a33] text-white text-base font-bold leading-normal tracking-wide shadow-md hover:bg-red-700 transition-colors">
+<span class="material-symbols-outlined">
+                    refresh
+                  </span>
+<span class="truncate">Try Again</span>
+</button>
+<button class="flex min-w-[150px] items-center justify-center gap-2 rounded-full h-12 px-6 bg-gray-100 text-gray-800 text-base font-bold leading-normal tracking-wide shadow-md hover:bg-gray-200 transition-colors">
+<span class="material-symbols-outlined">
+                    leaderboard
+                  </span>
+<span class="truncate">View Leaderboard</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
